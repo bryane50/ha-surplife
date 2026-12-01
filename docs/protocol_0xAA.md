@@ -380,24 +380,20 @@ and slot 2 = off at 00:30 daily, both with mask `0xfe`. **verified**
 ## 11. Discovery
 
 **verified AA**
-**TO DO : capture AA response**
 
 UDP to 48899, broadcast address.
 
 ```
 HF-A11ASSISTHREAD
-→ 192.168.1.50,AABBCCDDEEFF,AK001-ZJ21411,00112233445566778899aabbccddeeff
+192.168.0.16,7C3E82AC7F89,AK001-ZJ21411,c54ddaa8ade642e1b2407e47709b51eb
 ```
 
-`AT+LVER` returns `+ok=B6_26_20240514_ZG-BL-UFO`. **verified** on all three
-controllers.
+`AT+LVER` returns `+ok=AA_35_20230919_ZG-BL-UFO`
 
 ---
 
 ## 12. What is still unknown
 
-- **Visual appearance of scribble effects 3, 4, 6 and 7.** They are accepted;
-  nobody has described what they look like.
 - **Meaning of the last three bytes** of the state frame (`20 0c 01`, then
   `02 03`). They are stable across every capture, so they are probably an
   ASCII-ish firmware build tag, but that is **inferred** at best.
